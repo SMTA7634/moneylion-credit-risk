@@ -4,3 +4,11 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+
+# Submission & original input files
+moneylion_submission.zip
+project.md
+DS Take Home Guidelines.pdf
+dictionaries.zip
+[ASHBY INPUT]*
+_extracted/
